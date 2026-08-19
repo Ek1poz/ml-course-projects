@@ -8,23 +8,23 @@ This repository contains my practical assignments and projects completed during 
 
 **Basic Data Analysis & Visualization**
 * `Homework_01` – `Homework_02`: Working with arrays and tabular data (NumPy, Pandas).
-* `Homework_04`: Data visualization.
+* `Homework_03`: Data visualization.
 
 **Classical Machine Learning**
-* `Homework_05` – `Homework_07`: Linear regression, metric algorithms, decision trees.
-* `Homework_08` – `Homework_09`: Ensemble methods and handling class imbalance.
-* `Homework_10` – `Homework_11`: Clustering and dimensionality reduction.
+* `Homework_04` – `Homework_06`: Linear regression, metric algorithms, decision trees.
+* `Homework_07` – `Homework_08`: Ensemble methods and handling class imbalance.
+* `Homework_09` – `Homework_10`: Clustering and dimensionality reduction.
 
 **Deep Learning & Computer Vision (CV)**
-* `Homework_12` – `Homework_13`: Introduction to Deep Learning and convolutional neural networks (CNNs).
-* `Homework_14`: Image processing and augmentation (OpenCV, Albumentations).
+* `Homework_11` – `Homework_12`: Introduction to Deep Learning and convolutional neural networks (CNNs).
+* `Homework_13`: Image processing and augmentation (OpenCV, Albumentations).
 
 **Natural Language Processing (NLP)**
-* `Homework_15` – `Homework_16`: NLP basics and Named Entity Recognition (NER using spaCy).
-* `Homework_17`: Working with Transformers.
+* `Homework_14` – `Homework_15`: NLP basics and Named Entity Recognition (NER using spaCy).
+* `Homework_16`: Working with Transformers.
 
 **Reinforcement Learning**
-* `Homework_18`: Reinforcement Learning basics.
+* `Homework_17`: Reinforcement Learning basics.
 
 ## How to View the Code
 
