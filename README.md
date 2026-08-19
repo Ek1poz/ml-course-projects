@@ -2,9 +2,9 @@
 
 This repository contains my practical assignments and projects completed during a Machine Learning course. Each folder corresponds to a specific topic and includes the code used to solve particular tasks.
 
-**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, OpenCV, Albumentations, spaCy, Transformers.
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, Temsorflow, OpenCV, Albumentations, spaCy, Transformers.
 
-### 🗂 Course and Project Structure
+## Course and Project Structure
 
 **Basic Data Analysis & Visualization**
 * `Homework_01` – `Homework_02`: Working with arrays and tabular data (NumPy, Pandas).
@@ -26,6 +26,6 @@ This repository contains my practical assignments and projects completed during 
 **Reinforcement Learning**
 * `Homework_18`: Reinforcement Learning basics.
 
-### How to View the Code
+## How to View the Code
 
 All assignments are completed as Jupyter Notebooks (`.ipynb`). You do not need to install anything locally — simply open any folder in this repository and click on the notebook file to view the code, logic, and visualizations directly in your browser on GitHub.
