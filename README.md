@@ -2,7 +2,7 @@
 
 This repository contains my practical assignments and projects completed during a Machine Learning course. Each folder corresponds to a specific topic and includes the code used to solve particular tasks.
 
-**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, Temsorflow, OpenCV, Albumentations, spaCy, Transformers.
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, Tensorflow, OpenCV, Albumentations, spaCy, Transformers.
 
 ## Course and Project Structure
 
