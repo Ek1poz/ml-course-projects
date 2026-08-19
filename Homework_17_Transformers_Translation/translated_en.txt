@@ -1,0 +1,7 @@
+The artificial intelligence is one of the most important technologies in the modern world, and it's actively used in medicine, education, industry and information technology.
+
+One important aspect of machine learning is handling the natural language. Modern models can translate texts, analyze user emotions, answer questions, and automatically create new text.
+
+The Transformer architecture is an important part of the development of these models. Its Self-Attenition mechanism allows you to consider the relationships between different words in a sentence and to understand the context better.
+
+Using ready models from the HuggingFace library makes it a lot easier to develop these systems. You do not need to learn a complex neural network from scratch and you can download a pre-trained model and use it for a specific task.
